@@ -1,0 +1,17 @@
+# AWS Configuration
+aws_region = "us-east-1"
+
+# Budget Configuration
+budget_limit_usd = 50
+
+# Budget alert email addresses
+budget_alert_emails = [
+  "team@example.com",
+  "alerts@example.com"
+]
+
+# Cleanup Configuration
+cleanup_dry_run = false  # Set to true for testing
+
+# Resource Owner
+owner = "agent-team"
